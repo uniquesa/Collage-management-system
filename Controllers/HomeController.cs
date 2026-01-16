@@ -18,7 +18,48 @@ namespace Collage_management_system.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Courses()
+        {
+            return View();
+        }
+
+        public IActionResult StudentRegistration()
+        {
+            return View();
+        }
+
+        public IActionResult Departments()
+        {
+            return View();
+        }
+
+        public IActionResult Faculty()
+        {
+            return View();
+        }
+
+        public IActionResult Facilities()
+        {
+            return View();
+        }
+
+        public IActionResult OnlineAdmission()
+        {
+            return View();
+        }
+
+
+        public IActionResult ContactUs()
+        {
+            return View();
+        }
+
+        public IActionResult Feedback()
+        {
+            return View();
+        }
+
+        public IActionResult AdminLogin()
         {
             return View();
         }
